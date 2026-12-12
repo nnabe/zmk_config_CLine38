@@ -1,0 +1,247 @@
+layout: {zmk_keyboard: fish}
+layers:
+  keymap:
+  - L
+  - U
+  - F
+  - '-'
+  - K
+  - W
+  - R
+  - Y
+  - Q
+  - E
+  - {t: I, h: LGUI}
+  - {t: A, h: LALT}
+  - {t: O, h: LSHFT}
+  - ','
+  - G
+  - {t: T, h: RSHFT}
+  - {t: N, h: RALT}
+  - {t: S, h: RGUI}
+  - H
+  - P
+  - Z
+  - X
+  - C
+  - V
+  - D
+  - M
+  - J
+  - B
+  - {t: BSPC, h: math}
+  - {t: RET, h: LCTRL}
+  - {t: TAB, h: RCTRL}
+  - {t: SPACE, h: navi}
+  math:
+  - '1'
+  - '2'
+  - '3'
+  - {t: ▽, type: trans}
+  - '='
+  - <
+  - _
+  - '>'
+  - +
+  - '0'
+  - {t: '4', h: LGUI}
+  - {t: '5', h: LALT}
+  - {t: '6', h: LSHFT}
+  - .
+  - Sft+INT1
+  - {t: ':', h: RSHFT}
+  - {t: '-', h: RALT}
+  - {t: '"', h: RGUI}
+  - /
+  - '%'
+  - $
+  - '7'
+  - '8'
+  - '9'
+  - '!'
+  - '?'
+  - ''''
+  - ;
+  - {type: held}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: SPACE, h: system}
+  navi:
+  - ']'
+  - '@'
+  - '#'
+  - ^
+  - VOL UP
+  - ESC
+  - UP
+  - Sft+CAPS
+  - '['
+  - '#'
+  - {t: '*', h: LGUI}
+  - {t: '&', h: LALT}
+  - {t: (, h: LSHFT}
+  - Sft+INT3
+  - VOL DN
+  - LEFT
+  - DOWN
+  - RIGHT
+  - BRI UP
+  - PSCRN
+  - INT1
+  - '}'
+  - '{'
+  - '~'
+  - PREV
+  - PP
+  - NEXT
+  - BRI DN
+  - {t: BSPC, h: system}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {type: held}
+  mac_base:
+  - L
+  - U
+  - F
+  - '-'
+  - K
+  - W
+  - R
+  - Y
+  - Q
+  - E
+  - {t: I, h: LCTRL}
+  - {t: A, h: LALT}
+  - {t: O, h: LSHFT}
+  - ','
+  - G
+  - {t: T, h: RSHFT}
+  - {t: N, h: RALT}
+  - {t: S, h: RCTRL}
+  - H
+  - P
+  - Z
+  - X
+  - C
+  - V
+  - D
+  - M
+  - J
+  - B
+  - {t: BSPC, h: mac_math}
+  - {t: RET, h: LGUI}
+  - {t: TAB, h: RGUI}
+  - {t: SPACE, h: mac_navi}
+  mac_math:
+  - '1'
+  - '2'
+  - '3'
+  - {t: ▽, type: trans}
+  - '='
+  - <
+  - _
+  - '>'
+  - +
+  - '0'
+  - {t: '4', h: LCTRL}
+  - {t: '5', h: LALT}
+  - {t: '6', h: LSHFT}
+  - .
+  - Sft+INT1
+  - {t: ':', h: RSHFT}
+  - {t: '-', h: RALT}
+  - {t: '"', h: RCTRL}
+  - /
+  - '%'
+  - $
+  - '7'
+  - '8'
+  - '9'
+  - '!'
+  - '?'
+  - ''''
+  - ;
+  - {type: held}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: SPACE, h: system}
+  mac_navi:
+  - ']'
+  - '@'
+  - '#'
+  - ^
+  - VOL UP
+  - ESC
+  - UP
+  - Sft+CAPS
+  - '['
+  - '#'
+  - {t: '*', h: LCTRL}
+  - {t: '&', h: LALT}
+  - {t: (, h: LSHFT}
+  - Sft+INT3
+  - VOL DN
+  - LEFT
+  - DOWN
+  - RIGHT
+  - BRI UP
+  - Sft+Gui+3
+  - INT1
+  - '}'
+  - '{'
+  - '~'
+  - PREV
+  - PP
+  - NEXT
+  - BRI DN
+  - {t: BSPC, h: system}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {type: held}
+  system:
+  - {t: BT, h: '4'}
+  - BT CLR
+  - BT CLR ALL
+  - OUT TOG
+  - {t: mac_base, h: toggle}
+  - INS
+  - HOME
+  - PG UP
+  - F1
+  - {t: BT, h: '0'}
+  - {t: BT, h: '1'}
+  - {t: BT, h: '2'}
+  - {t: BT, h: '3'}
+  - F6
+  - F7
+  - DEL
+  - END
+  - PG DN
+  - APP
+  - F12
+  - F2
+  - F3
+  - F4
+  - F5
+  - F8
+  - F9
+  - F10
+  - F11
+  - {type: held}
+  - ''
+  - ''
+  - {type: held}
+  extra_1: ['', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '']
+  extra_2: ['', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '']
+  extra_3: ['', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '']
+combos:
+- p: [11, 12]
+  k: LANG2
+- p: [15, 16]
+  k: LANG1
+- p: [3, 8, 13]
+  k: '&bootloader'
+- p: [4, 14, 19]
+  k: '&bootloader'
+- p: [20, 21, 22, 23]
+  k: '&studio_unlock'

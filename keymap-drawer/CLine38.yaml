@@ -5,23 +5,23 @@ layers:
   - W
   - E
   - R
-  - T
+  - J
   - Y
   - U
   - I
   - O
   - P
-  - {t: A, h: LCTRL}
-  - S
-  - D
   - F
+  - {t: S, h: LEFT GUI}
+  - {t: D, h: LEFT ALT}
+  - {t: A, h: LCTRL}
   - G
   - H
-  - J
-  - K
-  - L
-  - {t: '-', h: RSFT}
-  - {t: Z, h: LSFT}
+  - {t: T, h: RCTRL}
+  - {t: K, h: RIGHT ALT}
+  - {t: L, h: RIGHT GUI}
+  - '-'
+  - Z
   - X
   - C
   - V
@@ -31,105 +31,95 @@ layers:
   - ','
   - .
   - SCROLL
-  - LGUI
-  - LALT
-  - {t: INT MUHENKAN, h: MOUSE}
+  - ''
+  - ''
+  - ''
+  - {t: TAB, h: LSHIFT}
   - {t: SPACE, h: '1'}
-  - {t: INT HENKAN, h: LSFT}
-  - RET
-  - BSPC
-  - DEL
+  - {t: BACKSPACE, h: MOUSE}
+  - {t: RSHFT, h: BSPC}
+  - ''
   '1':
-  - ^
-  - '7'
-  - '8'
-  - '9'
-  - '@'
-  - (
-  - )
-  - '"'
-  - ;
-  - '!'
   - +
-  - '4'
-  - '5'
-  - '6'
-  - '#'
-  - '['
-  - ']'
-  - ''''
-  - ':'
-  - '?'
-  - '*'
   - '1'
   - '2'
   - '3'
+  - {t: ▽, type: trans}
+  - ''
+  - <
   - _
-  - /
-  - \
-  - '&'
-  - '|'
+  - '>'
   - '%'
+  - '0'
+  - {t: '4', h: LGUI}
+  - {t: '5', h: LALT}
+  - {t: '6', h: LSHFT}
+  - Ctl+PG UP
+  - '='
+  - {t: ':', h: RSHFT}
+  - {t: '-', h: RALT}
+  - {t: '"', h: RGUI}
+  - /
+  - $
+  - '7'
+  - '8'
+  - '9'
+  - Ctl+PG DN
+  - Sft+INT1
+  - '!'
+  - '?'
+  - ''''
+  - ;
   - '0'
   - .
   - ','
-  - {type: held}
   - {t: ▽, type: trans}
+  - {type: held}
   - RET
   - BSPC
   - $
   MOUSE:
+  - '['
+  - ']'
+  - '@'
+  - '#'
+  - ''
+  - VOL UP
+  - ESC
+  - UP
+  - Sft+CAPS
   - {t: ▽, type: trans}
-  - F7
-  - F8
-  - F9
-  - F10
-  - Ctl+Y
-  - Ctl+C
-  - Ctl+V
-  - Ctl+X
-  - Ctl+P
-  - {t: ▽, type: trans}
-  - F4
-  - F5
-  - F6
-  - F11
-  - Ctl+Z
-  - '&mkp MB1'
-  - UP ARROW
-  - '&mkp MB2'
-  - Ctl+F
-  - {t: ▽, type: trans}
-  - F1
-  - F2
-  - F3
-  - F12
-  - Ctl+A
-  - LEFT ARROW
-  - DOWN ARROW
-  - RIGHT ARROW
-  - HOME
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {type: held}
+  - '#'
+  - {t: '*', h: LGUI}
+  - {t: '&', h: LALT}
+  - {t: (, h: LSHFT}
+  - ^
+  - VOL DN
+  - LEFT
+  - DOWN
+  - RIGHT
+  - BRI UP
+  - INT1
+  - '}'
+  - '{'
+  - '~'
+  - Sft+INT3
+  - MUTE
+  - PREV
+  - PP
+  - NEXT
+  - BRI DN
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - RET
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: RET, type: held}
   - BSPC
   - ESC
   SCROLL:
   - BT CLR
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
   - BT CLR ALL
-  - {t: BT, h: '4'}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -138,17 +128,27 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - {t: BT, h: '0'}
   - {t: BT, h: '1'}
   - {t: BT, h: '2'}
   - {t: BT, h: '3'}
+  - OUT TOG
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {type: held}
-  - {t: BT, h: '0'}
+  - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -275,6 +275,10 @@ layers:
   - {t: ▽, type: trans}
 combos:
 - p: [12, 13]
-  k: TAB
-- p: [11, 12]
-  k: Sft+TAB
+  k: LANG2
+- p: [17, 18]
+  k: LANG1
+- p: [6, 7]
+  k: '&mkp MB1'
+- p: [7, 8]
+  k: '&mkp MB2'
