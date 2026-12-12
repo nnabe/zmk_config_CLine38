@@ -5,6 +5,7 @@
 #include <dt-bindings/zmk/bt.h>
 #include <dt-bindings/zmk/keys.h>
 #include <dt-bindings/zmk/outputs.h>
+#include <dt-bindings/zmk/pointing.h>
 
 &mt {
     flavor = "balanced";
@@ -16,13 +17,23 @@
         compatible = "zmk,combos";
 
         tab {
-            bindings = <&kp TAB>;
+            bindings = <&kp LANG2>;
             key-positions = <12 13>;
         };
 
         shift_tab {
-            bindings = <&kp LS(TAB)>;
-            key-positions = <11 12>;
+            bindings = <&kp LANG1>;
+            key-positions = <17 18>;
+        };
+
+        Lclick {
+            bindings = <&mkp MB1>;
+            key-positions = <6 7>;
+        };
+
+        Rclick {
+            bindings = <&mkp MB2>;
+            key-positions = <7 8>;
         };
     };
 
