@@ -34,7 +34,7 @@ manifest:
       revision: zmk-v0.3.0.0
     - name: zmk-feature-custom-settings
       remote: cormoran
-      revision: main
+      revision: 56ad4260388486e513f07c45a6ab1a404e3e7878
     - name: zmk-feature-runtime-macro
       remote: cormoran
       revision: main
