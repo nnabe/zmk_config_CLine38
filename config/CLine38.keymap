@@ -17,12 +17,12 @@
     combos {
         compatible = "zmk,combos";
 
-        tab {
+        eisuu {
             bindings = <&kp LANG2>;
             key-positions = <12 13>;
         };
 
-        shift_tab {
+        kana {
             bindings = <&kp LANG1>;
             key-positions = <17 16>;
         };
@@ -35,6 +35,12 @@
         Rclick {
             bindings = <&mkp MB2>;
             key-positions = <7 8>;
+        };
+
+        xn {
+            bindings = <&xn>;
+            key-positions = <17 18>;
+            layers = <0 7>;
         };
     };
 
@@ -102,12 +108,12 @@
     keymap {
         compatible = "zmk,keymap";
 
-        default_layer {
+        o24 {
             bindings = <
-&ya    &kp W           &kp E           &kp R        &kp T                                           &kp L            &kp U           &kp I            &kp O               &kp P
-&kp A  &mt LEFT_GUI S  &mt LEFT_ALT D  &mt LCTRL F  &kp G                                           &kp H            &mt_yu RCTRL 0  &mt RIGHT_ALT K  &mt_yo RIGHT_GUI 0  &xn
-&kp Z  &kp X           &kp C           &kp V        &kp B                                           &kp N            &kp M           &kp COMMA        &kp DOT             &kp MINUS
-       &none           &none           &none        &mt LSHIFT TAB  &lt 1 SPACE    &lt 2 BACKSPACE  &mt ENTER RSHFT                                   &mo 3
+&kp Q  &kp L           &kp U           &kp DOT      &kp SEMICOLON                                   &kp F                  &kp W        &kp R            &kp Y            &kp P
+&kp E  &mt LEFT_GUI I  &mt LEFT_ALT A  &mt LCTRL O  &kp MINUS                                       &kp K                  &mt RCTRL T  &mt RIGHT_ALT N  &mt RIGHT_GUI S  &kp H
+&kp Z  &kp X           &kp C           &kp V        &kp COMMA                                       &kp G                  &kp D        &kp M            &kp J            &kp B
+       &to 7           &none           &none        &mt LSHIFT TAB  &lt 1 SPACE    &lt 2 BACKSPACE  &mt RIGHT_SHIFT ENTER                                &mo 3
             >;
         };
 
@@ -162,6 +168,15 @@
 &trans  &trans  &trans  &trans  &trans                    &trans  &trans  &trans  &trans  &trans
 &trans  &trans  &trans  &trans  &trans                    &trans  &trans  &trans  &trans  &trans
         &trans  &trans  &trans  &trans  &trans    &trans  &trans                  &trans
+            >;
+        };
+
+        qwerty {
+            bindings = <
+&kp Q  &kp W           &kp E           &kp R        &kp T                                           &kp Y            &kp U        &kp I            &kp O            &kp P
+&kp A  &mt LEFT_GUI S  &mt LEFT_ALT D  &mt LCTRL F  &kp G                                           &kp H            &mt RCTRL J  &mt RIGHT_ALT K  &mt RIGHT_GUI L  &xn
+&kp Z  &kp X           &kp C           &kp V        &kp B                                           &kp N            &kp M        &kp COMMA        &kp DOT          &kp MINUS
+       &to 0           &none           &none        &mt LSHIFT TAB  &lt 1 SPACE    &lt 2 BACKSPACE  &mt ENTER RSHFT                                &mo 3
             >;
         };
     };
